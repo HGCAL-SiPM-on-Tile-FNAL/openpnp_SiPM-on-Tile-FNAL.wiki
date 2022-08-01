@@ -1,5 +1,3 @@
-## Welcome to the openpnp_SiPM-on-Tile-FNAL wiki!
-
 ### Instructions to run a job:
 Please see "Troubleshooting FAQ" if you run into any trouble.
 1. Log in to lab computer.
