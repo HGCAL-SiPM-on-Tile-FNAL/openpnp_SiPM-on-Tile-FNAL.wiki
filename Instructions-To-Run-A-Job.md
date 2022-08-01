@@ -35,12 +35,19 @@ mvn package
 
 
 ### Branches:
-* develop_FNAL:
-* develop_FNAL_test20220630:
-* develop:
-* test_FNAL_teset20220719:
-* test:
+* **develop_FNAL:** our "master" branch
+* **develop_FNAL_test20220630:** testing out changes from "develop" branch
+  * Automatically creates "CornerLog" and "JobData" directories
+  * For measurements outside of a job, creates "Initialize_xx.csv" file where xx = OpenPnP software start timestamp
+  * For measurements within a job, for each job creates "Job_xx.csv" file where xx = job start timestamp
+* **develop:** maintained to be the same as "develop" branch of openpnp/openpnp
+* **test_FNAL_teset20220719:** merging our "develop_FNAL_test20220630" branch with "test" branch which includes multi-shot bottom vision feature
+* **test:** maintained to be the same as "test" branch of openpnp/openpnp, currently includes multi-shot bottom vision feature
 
 ### Troubleshooting FAQ:
-* Configuration files
-* System 
+* **Configuration files:** If running .\openpnp.bat throws an error about .xml configuration files, go to "ppd-cap-ppd-137190/.openpnp2" directory. Under the "backups" directory, there are these directories:
+  * 2022-..._openpnp_test
+  * 2022-..._test_FNAL_test20220719
+  * 2022-..._develop_FNAL_test20220630
+
+  Go to the directory which matches the name of the branch you're working in. (Any of the develop* branches should work with the develop_FNAL_test20220630 configuration files.) Copy the four files inside and replace the same files in the top directory of .openpnp2. Run .\openpnp.bat again and this should fix the problem.
