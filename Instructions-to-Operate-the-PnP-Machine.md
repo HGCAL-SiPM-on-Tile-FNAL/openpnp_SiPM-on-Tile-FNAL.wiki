@@ -40,6 +40,7 @@ mvn package
   * For measurements within a job, for each job creates "Job_xx.csv" file where xx = job start timestamp
 * **develop:** maintained to be the same as "develop" branch of openpnp/openpnp
 * **test_FNAL_teset20220719:** merging our "develop_FNAL_test20220630" branch with "test" branch which includes multi-shot bottom vision feature
+* **test_FNAL_teset20220804:** merging our "develop_FNAL_test20220804" branch with "test" branch which includes multi-shot bottom vision feature, and Issues & Solutions
 * **test:** maintained to be the same as "test" branch of openpnp/openpnp, currently includes multi-shot bottom vision feature
 
 ### Troubleshooting FAQ:
